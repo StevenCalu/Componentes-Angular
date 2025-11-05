@@ -1,0 +1,10 @@
+<h2>Conexion entre componentes (Botón - Input)</h2>
+
+<app-app-input [(textValue)]="text"></app-app-input>
+<app-app-button (buttonClicked)="mostrarTexto()"></app-app-button>
+
+<div class="resultado">
+  <p [hidden]="!mostrar">
+    <strong>Texto:</strong> {{ text }}
+  </p>
+</div>
